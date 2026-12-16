@@ -12,6 +12,7 @@ I enjoy turning research questions into working systems, designing controlled ex
 | --- | --- | --- |
 | [Pinakes AI](https://github.com/yingora/pinakes-ai) | Local-first RAG for research knowledge, combining hybrid retrieval, reranking and original-source citations | [Demo](https://github.com/yingora/pinakes-ai/blob/main/docs/DEMO.md) · [Validation](https://github.com/yingora/pinakes-ai/blob/main/docs/VALIDATION.md) · [Research results](https://github.com/yingora/pinakes-ai/blob/main/docs/RESEARCH-RESULTS.md) |
 | [MiniMind LLM Training](https://github.com/yingora/minimind-llm-training) | Experimental study of a 64M-class language model based on the open-source MiniMind implementation, covering pretraining, supervised fine-tuning and post-training | [Training records, evaluation and limitations](https://github.com/yingora/minimind-llm-training#training-pipeline-and-verified-status) |
+| [Multi-Agent E-commerce System](https://github.com/yingora/multi-agent-ecommerce-system) | Adapted multi-agent recommendation and marketing workflow using LangGraph and FastAPI, with inventory safeguards and offline reliability testing | [Validation](https://github.com/yingora/multi-agent-ecommerce-system/blob/main/docs/VALIDATION.md) · [Engineering changes](https://github.com/yingora/multi-agent-ecommerce-system/blob/main/docs/CHANGELOG.md) |
 
 ## Research interests
 
